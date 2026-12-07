@@ -4,7 +4,7 @@
 %-------------------------------------------------------------
 \documentclass[10pt,a4paper]{article}
 
-\usepackage[top=0.45in, bottom=0.45in, left=0.6in, right=0.6in]{geometry}
+\usepackage[top=0.42in, bottom=0.42in, left=0.58in, right=0.58in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{hyperref}
@@ -30,10 +30,10 @@
 
 %---------- Section style: accent bar + rule ----------
 \titleformat{\section}
-  {\fontsize{11.5pt}{13pt}\selectfont\bfseries\color{headblue}\uppercase}
-  {}{0em}{\color{accentblue}\rule[-2pt]{3pt}{11pt}\hspace{6pt}}
-  [\vspace{2pt}{\color{accentblue}\hrule height 0.7pt}]
-\titlespacing*{\section}{0pt}{12pt}{7pt}
+  {\fontsize{11.2pt}{12.8pt}\selectfont\bfseries\color{headblue}\uppercase}
+  {}{0em}{\color{accentblue}\rule[-2pt]{3pt}{10.8pt}\hspace{6pt}}
+  [\vspace{1.5pt}{\color{accentblue}\hrule height 0.7pt}]
+\titlespacing*{\section}{0pt}{11pt}{6pt}
 
 %---------- PDF metadata (helps ATS and search) ----------
 \hypersetup{
@@ -45,52 +45,52 @@
 }
 
 %---------- Helpers ----------
-% Each entry reserves space so it never splits across pages.
+% Each entry reserves space so it never splits awkwardly across pages.
 \newcommand{\entry}[4]{%
-  \needspace{5\baselineskip}%
+  \needspace{3.5\baselineskip}%
   {\bfseries\color{headblue}#1} \hfill {\color{darkgray}\small #2}\\[1pt]
-  {\itshape #3} \hfill {\color{darkgray}\small\itshape #4}\par}
+  {\itshape #3} \hfill {\color{darkgray}\small\itshape #4}\par\nobreak}
 
 \newcommand{\project}[3]{%
-  \needspace{4\baselineskip}%
+  \needspace{3.2\baselineskip}%
   {\bfseries\color{headblue}#1} \hfill {\small #3}\\[1pt]
-  {\color{darkgray}\small\itshape #2}\par}
+  {\color{darkgray}\small\itshape #2}\par\nobreak}
 
 \newcommand{\subhead}[1]{%
-  \needspace{3\baselineskip}%
-  \vspace{4pt}{\color{accentblue}\small\bfseries #1}\par}
+  \needspace{2.5\baselineskip}%
+  \vspace{4pt}{\color{accentblue}\small\bfseries #1}\par\nobreak}
 
 \newenvironment{bullets}
   {\begin{itemize}[leftmargin=1.3em, itemsep=1.5pt, parsep=0pt, topsep=2pt]}
-  {\end{itemize}\vspace{6pt}}
+  {\end{itemize}\vspace{5.5pt}}
 
 \newenvironment{tightbullets}
   {\begin{itemize}[leftmargin=1.3em, itemsep=1.5pt, parsep=0pt, topsep=2pt]}
   {\end{itemize}}
 
-\newcommand{\gap}{\vspace{6pt}}
+\newcommand{\gap}{\vspace{5.5pt}}
 
 %=============================================================
 \begin{document}
 \color{bodytext}
-\fontsize{10.5pt}{13pt}\selectfont
+\fontsize{10.2pt}{12.6pt}\selectfont
 \raggedright
 \setlength{\emergencystretch}{3em}
 
 %---------- HEADER ----------
 \begin{center}
-  {\fontsize{24pt}{28pt}\selectfont\bfseries\color{headblue} Neel Sahani}\\[5pt]
-  {\fontsize{11.5pt}{13pt}\selectfont\color{accentblue} Full-Stack, AI \& Automation Engineer}\\[7pt]
+  {\fontsize{23.5pt}{27pt}\selectfont\bfseries\color{headblue} Neel Sahani}\\[4.5pt]
+  {\fontsize{11.2pt}{12.8pt}\selectfont\color{accentblue} Full-Stack, AI \& Automation Engineer}\\[6.5pt]
   {\small\color{darkgray}
   \faMapMarker*\ Mumbai, Maharashtra, India \quad\textbar\quad
   \faPhone\ +91-83569-98852 \quad\textbar\quad
-  \faEnvelope\ \href{mailto:neilsahani55@gmail.com}{neilsahani55@gmail.com}}\\[3pt]
+  \faEnvelope\ \href{mailto:neilsahani55@gmail.com}{neilsahani55@gmail.com}}\\[2.5pt]
   {\small\color{darkgray}
   \faGlobe\ \href{https://neelsahani.me}{neelsahani.me} \quad\textbar\quad
   \faLinkedin\ \href{https://www.linkedin.com/in/neel-sahani/}{linkedin.com/in/neel-sahani} \quad\textbar\quad
   \faGithub\ \href{https://github.com/neilsahani55}{github.com/neilsahani55}}
 \end{center}
-\vspace{-4pt}
+\vspace{-3pt}
 
 %---------- SUMMARY ----------
 \section{Professional Summary}
@@ -98,7 +98,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 %---------- SKILLS ----------
 \section{Technical Skills}
-\begin{itemize}[leftmargin=1.3em, itemsep=2pt, parsep=0pt, topsep=0pt]
+\begin{itemize}[leftmargin=1.3em, itemsep=1.8pt, parsep=0pt, topsep=0.5pt]
   \item \textbf{Generative AI \& LLMs:} OpenAI, Google Gemini, Anthropic Claude, NVIDIA NIM, OpenRouter, Ollama, LangChain, Google Genkit, AI Agents, Prompt Engineering, Voice AI
   \item \textbf{Automation:} n8n, Selenium, Workflow Automation, Process Automation, Webhooks, Web Scraping, ETL Pipelines, GitHub Actions
   \item \textbf{Languages \& Frameworks:} Python, JavaScript, TypeScript, SQL, Django, FastAPI, Flask, Node.js, React, Next.js, Tailwind CSS, C++
@@ -130,7 +130,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
   \item Built \textbf{FlowGen}, a Django platform that orchestrates n8n AI workflows for blogs, landing pages and page analysis.
   \item Developed features for the company's \textbf{UCaaS} platform and \textbf{Flowchat} using Django, React and REST APIs.
 \end{tightbullets}
-\vspace{8pt}
+\vspace{7pt}
 
 \entry{Summer Intern, Client Interaction Team}{May 2024 -- Jun 2024}
       {Chetana's Self Financing Courses}{Mumbai, Maharashtra}
@@ -181,6 +181,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 \begin{bullets}
   \item Designed an obstacle-detecting walking stick with real-time audio alerts; presented at Startup Mahakumbh, New Delhi.
 \end{bullets}
+
 \project{Other Projects}
   {Python, JavaScript, Next.js}
   {\href{https://github.com/neilsahani55}{\faGithub\ All Repositories}}
@@ -191,7 +192,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 %---------- AWARDS ----------
 \section{Awards \& Achievements}
-\begin{itemize}[leftmargin=1.3em, itemsep=2pt, parsep=0pt, topsep=0pt]
+\begin{itemize}[leftmargin=1.3em, itemsep=1.8pt, parsep=0pt, topsep=0.5pt]
   \item \textbf{MSSU Tata Startup Award (Winner)} for Smart Stick for the Blind; presented at \textbf{Startup Mahakumbh, New Delhi}.
   \item \textbf{MHT CET (MCA): 99.59 percentile}, ranking in the top 0.5\% of candidates statewide.
 \end{itemize}
@@ -206,7 +207,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 %---------- CERTIFICATIONS ----------
 \section{Certifications}
-\begin{itemize}[leftmargin=1.3em, itemsep=2pt, parsep=0pt, topsep=0pt]
+\begin{itemize}[leftmargin=1.3em, itemsep=1.8pt, parsep=0pt, topsep=0.5pt]
   \item \textbf{AWS:} Knowledge: Compute badge, Cloud Practitioner Essentials, Prompt Engineering, Lambda Foundations, and 17 more Skill Builder courses
   \item \textbf{Forage \& Others:} Software Engineering (Wells Fargo), Data Analytics (Deloitte), GenAI Data Analytics (Tata), Microsoft 365 Copilot, Power BI (Infosys)
 \end{itemize}
