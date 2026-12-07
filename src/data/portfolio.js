@@ -293,6 +293,18 @@ export const projects = [
     code: 'https://github.com/neilsahani55/NewsSphere',
   },
   {
+    title: 'EcoLoop',
+    desc: 'Connect surplus food with people who need it and give unwanted electronics a responsible path to recycling — one intelligent platform linking donors, NGOs, volunteers, citizens and recyclers for a better circular future.',
+    tags: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Leaflet', 'TailwindCSS'],
+    icon: 'recycle',
+    tone: 'mint',
+    color: '#15803d',
+    badge: 'New',
+    image: '/projects/ecoloop.jpg',
+    demo: 'https://ecoloope.vercel.app/',
+    code: 'https://github.com/neilsahani55/ecoloop',
+  },
+  {
     title: 'PromptStudio',
     desc: 'AI prompt-generation studio and multi-model media suite — turn posts or screenshots into Midjourney/DALL-E/SD/Flux prompts and generate images/videos across 4+ models at once.',
     tags: ['Next.js', 'TypeScript', 'Supabase', 'Google Genkit', 'TailwindCSS'],

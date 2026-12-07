@@ -16,6 +16,7 @@ import {
   Github,
   ChevronLeft,
   ChevronRight,
+  Recycle,
 } from 'lucide-react'
 import { projects, projectsIntro } from '../data/portfolio.js'
 
@@ -31,6 +32,7 @@ const ICONS = {
   filetext: FileText,
   dish: SatelliteDish,
   more: FolderGit2,
+  recycle: Recycle,
 }
 
 // Badge background matches the project's `tone`.
