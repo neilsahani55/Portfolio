@@ -26,7 +26,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ### Full-Stack, AI & Automation Engineer
 **MCM BPO Pvt. Ltd.** — Mumbai, Maharashtra
-*Jul 2025 -- Present*
+*Jul 2025 – Present*
 
 **Automation & Data Engineering**
 - Automated critical business workflows end to end with Python, n8n and Selenium, improving operational efficiency by **30%**.
@@ -46,7 +46,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ### Summer Intern, Client Interaction Team
 **Chetana's Self Financing Courses** — Mumbai, Maharashtra
-*May 2024 -- Jun 2024*
+*May 2024 – Jun 2024*
 
 - Managed communication with prospective students and parents through email, calls and meetings during admissions.
 - Maintained the admissions database and received a letter of appreciation for professionalism.
@@ -55,7 +55,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ## Projects
 
-### NewsSphere -- AI News Intelligence Platform
+### NewsSphere – AI News Intelligence Platform
 *React, Supabase, GitHub Actions, Vercel, LLM APIs*
 [🔗 Live](https://www.newssphere.tech) \| [🐙 Code](https://github.com/neilsahani55/NewsSphere)
 
@@ -65,7 +65,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ---
 
-### EcoLoop -- Food Rescue & E-Waste Recycling Platform
+### EcoLoop – Food Rescue & E-Waste Recycling Platform
 *React, TypeScript, FastAPI, PostgreSQL, Leaflet*
 [🔗 Live](https://ecoloope.vercel.app) \| [🐙 Code](https://github.com/neilsahani55/ecoloop)
 
@@ -74,7 +74,7 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ---
 
-### PromptStudio -- Generative AI Prompt & Media SaaS
+### PromptStudio – Generative AI Prompt & Media SaaS
 *Next.js, TypeScript, Google Genkit, Supabase*
 [🔗 Live](https://promptstudios.vercel.app) \| [🐙 Code](https://github.com/neilsahani55/PromptStudio)
 
@@ -84,16 +84,16 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ---
 
-### FlowGen -- AI Content Generation Platform
+### FlowGen – AI Content Generation Platform
 *Python, Django, n8n, OpenAI, Jazzmin*
 [🐙 Code](https://github.com/neilsahani55/Flowgen)
 
-- Built a Django 5 web application with a central dashboard where users generate and edit blogs, landing pages and page analyses -- complete with SEO-optimised meta titles, meta descriptions and images.
+- Built a Django 5 web application with a central dashboard where users generate and edit blogs, landing pages and page analyses — complete with SEO-optimised meta titles, meta descriptions and images.
 - Added user authentication (register, login, profile) and integrated n8n + OpenAI webhook pipelines that deliver content asynchronously.
 
 ---
 
-### Smart Stick for the Blind -- Assistive IoT Device
+### Smart Stick for the Blind – Assistive IoT Device
 *Arduino, C++, Ultrasonic Sensors*
 🏆 *Award Winner*
 
@@ -121,11 +121,11 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ### Master of Computer Applications (MCA)
 *Indira Gandhi National Open University (IGNOU)*
-**2026 -- 2028 (Pursuing)**
+**2026 – 2028 (Pursuing)**
 
 ### Bachelor of Science in Information Technology (BSc IT)
 *Chetana's H. S. College, University of Mumbai*
-**2022 -- 2025** · CGPI: 9.42/10
+**2022 – 2025** · CGPI: 9.42/10
 
 ---
 
