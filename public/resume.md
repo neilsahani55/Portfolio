@@ -65,6 +65,15 @@ Full-stack AI and automation engineer experienced in building AI agents, LLM app
 
 ---
 
+### EcoLoop -- Food Rescue & E-Waste Recycling Platform
+*React, TypeScript, FastAPI, PostgreSQL, Leaflet*
+[🔗 Live](https://ecoloope.vercel.app) \| [🐙 Code](https://github.com/neilsahani55/ecoloop)
+
+- Built a full-stack circular-economy platform connecting surplus-food donors and e-waste owners with NGOs, volunteers, citizens and recyclers.
+- Engineered a FastAPI + PostgreSQL backend with Argon2/JWT and OAuth sign-in, plus Leaflet maps using Nominatim geocoding and OSRM pickup routing.
+
+---
+
 ### PromptStudio -- Generative AI Prompt & Media SaaS
 *Next.js, TypeScript, Google Genkit, Supabase*
 [🔗 Live](https://promptstudios.vercel.app) \| [🐙 Code](https://github.com/neilsahani55/PromptStudio)
